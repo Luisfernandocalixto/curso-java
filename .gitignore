@@ -1,0 +1,154 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+# ============================================================
+# SECRETOS Y VARIABLES DE ENTORNO  ← MÁS IMPORTANTE
+# ============================================================
+.env
+.env.*
+!.env.example          # sí se versiona como plantilla
+
+# Perfiles con credenciales reales
+application-local.yml
+application-dev.yml
+application-prod.yml
+application-staging.yml
+application-local.properties
+application-prod.properties
+/src/main/resources/properties
+# Archivos de secretos explícitos
+secrets/
+*.secret
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*.truststore
+
+# ============================================================
+# SALIDA DE COMPILACIÓN (Maven y Gradle)
+# ============================================================
+target/
+build/
+out/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# Gradle wrapper cache
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# ============================================================
+# IDES Y EDITORES
+# ============================================================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# VS Code
+.vscode/
+!.vscode/extensions.json   # sí se puede compartir
+
+# NetBeans
+nbproject/
+nbbuild/
+nbdist/
+
+# ============================================================
+# LOGS Y TEMPORALES
+# ============================================================
+*.log
+logs/
+log/
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Spring Boot DevTools
+.devtools
+
+# ============================================================
+# SISTEMA OPERATIVO
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ============================================================
+# DOCKER / INFRAESTRUCTURA
+# ============================================================
+.env.docker
+.env.docker.local
+docker-compose.override.yml
+
+# ============================================================
+# HERRAMIENTAS DE COBERTURA Y REPORTES
+# ============================================================
+/report/
+jacoco.exec
+*.html            # reportes generados
+*.xml             # si son generados por tests (no pom.xml)
+!pom.xml
+!**/src/**/*.xml
+
+# ============================================================
+# MAVEN WRAPPER (opcional, muchos equipos sí lo versionan)
+# ============================================================
+# Comenta estas líneas si quieres versionar el wrapper:
+# .mvn/wrapper/maven-wrapper.jar
